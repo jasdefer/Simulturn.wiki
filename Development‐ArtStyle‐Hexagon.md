@@ -55,4 +55,3 @@ This is the current draft for an hexagon representation for an all knowing obser
   <text style="fill: rgb(51, 51, 51); font-family: &quot;Roboto Mono&quot;; font-size: 19px; white-space: pre;" x="-131.918" y="300.25">Structure</text>
   <text style="fill: rgb(51, 51, 51); font-family: &quot;Roboto Mono&quot;; font-size: 19px; white-space: pre;" x="-113.811" y="199.253">Army</text>
 </svg>
-```
